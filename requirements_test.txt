@@ -6,4 +6,4 @@
 # Bumped by Dependabot; the nightly compat workflow also tests the latest stable and beta.
 
 ruff==0.17.5
-pytest-homeassistant==2026.11.2
+pytest-homeassistant==2026.11.3
