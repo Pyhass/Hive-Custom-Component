@@ -25,6 +25,10 @@ from custom_components.hive.const import (
 
 from .conftest import DEVICE_DATA, HUB_ID, PASSWORD, TOKENS
 
+# START/END are fixed dates, so pin "now" before them for every test that
+# doesn't set its own time; otherwise the tests break once those dates pass.
+pytestmark = pytest.mark.freeze_time("2026-12-01 12:00:00+00:00")
+
 START = datetime(2026, 12, 20, 10, 15, tzinfo=UTC)
 END = datetime(2027, 1, 3, 18, 30, tzinfo=UTC)
 START_MS = int(START.timestamp() * 1000)
